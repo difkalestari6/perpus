@@ -1,0 +1,25 @@
+# Environment variables
+.env
+
+# Upload folder (kecuali .gitkeep)
+uploads/*
+!uploads/.gitkeep
+
+# Vendor dependencies
+vendor/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
